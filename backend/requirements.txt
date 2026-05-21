@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+sqlalchemy
+opencv-python-headless
+numpy
+python-jose[cryptography]
+passlib
+python-multipart
+google-generativeai
+python-dotenv
